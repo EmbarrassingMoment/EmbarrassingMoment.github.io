@@ -49,6 +49,16 @@ toc_icon: "list-ul"
 - アーティスト・プランナー間の調整 & ワークフロー最適化
 - 若手エンジニア育成 (2名、3ヶ月プログラム)
 
+## 受託案件 (Contract Work)
+
+### [Coloso オンライン講座](https://coloso.jp/products/technicalartist-kurorekishi-jp)
+**動画講座 / UE5 プロシージャルマテリアル · Coloso (Day1 Company)**
+
+Unreal Engine 5で、テクスチャを使わないマテリアルを作る動画講座です。
+*   **扱う内容:** ブレンドモードとマテリアルドメイン、UVと極座標、時間によるアニメーション、SDFの図形とスムーズな合成、イージング付きの画面ワイプ、デカールとスキャナー演出、ナイトビジョンやVHS・CRTなどのポストプロセス。
+*   **関連作品:** [ProceduralDrawingMaterialSamples](https://github.com/EmbarrassingMoment/ProceduralDrawingMaterialSamples) や [TransitionFX](https://github.com/EmbarrassingMoment/TransitionFX_Dev) で使っている技法も扱っています。
+*   **講座ページ:** [Colosoで見る](https://coloso.jp/products/technicalartist-kurorekishi-jp)
+
 ## エンジンへの貢献 (Engine Contributions)
 
 ### Unreal Engine 5 Source Code

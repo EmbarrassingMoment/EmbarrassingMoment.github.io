@@ -48,6 +48,16 @@ With a strong focus on **asset management, workflow optimization**, and **tool d
 - Artist/Planner Coordination & Workflow Optimization
 - Junior Developer Training (2 developers, 3-month program)
 
+## Contract Work
+
+### [Online Course on Coloso](https://coloso.jp/products/technicalartist-kurorekishi-jp)
+**Video Course / UE5 Procedural Materials · Coloso (Day1 Company)**
+
+A video course on building texture-free materials in Unreal Engine 5.
+*   **Topics:** Blend modes and material domains, UV and polar coordinates, time-based animation, SDF shapes and smooth blending, screen wipes with easing, decals and a scanner-sweep effect, and post-process effects such as night vision and VHS/CRT.
+*   **Related Work:** Covers techniques also used in [ProceduralDrawingMaterialSamples](https://github.com/EmbarrassingMoment/ProceduralDrawingMaterialSamples) and [TransitionFX](https://github.com/EmbarrassingMoment/TransitionFX_Dev).
+*   **Course Page:** [View on Coloso (Japanese)](https://coloso.jp/products/technicalartist-kurorekishi-jp)
+
 ## Engine Contributions
 
 ### Unreal Engine 5 Source Code
