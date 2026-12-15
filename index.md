@@ -63,7 +63,7 @@ A video course on building texture-free materials in Unreal Engine 5.
 **Unity 6 / WebGL · Sole Client Engineer · Aug 2026 – present**
 *The title is withheld until the game is announced. No game assets are shown.*
 
-I built the whole game client (about 26k lines of runtime C# and 21k lines of editor tooling), working with the director, a server engineer and scenario writers.
+I built the whole game client, working with the director, a server engineer and scenario writers.
 *   **Scenario Preview Tool:** A preview mode in the Windows build loads a folder of scenario CSV files and plays them on the real in-game screen. It reloads on demand and catches text overflow (checked against the actual TextMeshPro line breaks), unknown speakers, missing jump labels and files not saved as UTF-8. Writers check their scenes without opening Unity.
 *   **Editor Automation:** Prefab builders that assemble screens and popups from code, face icons cropped automatically from 3200px character art, and BGM/SE loudness matched to EBU R128 targets by editing only the MP3 gain values, with no re-encoding.
 *   **WebGL Delivery:** Two builds, DXT for PC and ASTC for mobile browsers, behind an entry page that picks one based on the browser's texture support. I tested the Addressables CDN setup against a local CDN that simulates CORS, caching and failed downloads, and cut the build's data from 26 MB to 13 MB.
