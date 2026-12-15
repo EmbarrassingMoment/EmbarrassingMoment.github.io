@@ -23,6 +23,7 @@ toc_icon: "list-ul"
 **ゲームエンジン (Game Engines)**
 ![Unreal Engine 5](https://img.shields.io/badge/Unreal_Engine_5-313131?style=for-the-badge&logo=unrealengine&logoColor=white)
 ![Cocos Creator](https://img.shields.io/badge/Cocos_Creator-2C3E50?style=for-the-badge&logoColor=white)
+![Unity](https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white)
 
 **プログラミング言語 (Languages)**
 ![C++](https://img.shields.io/badge/C++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
@@ -58,6 +59,18 @@ Unreal Engine 5で、テクスチャを使わないマテリアルを作る動�
 *   **扱う内容:** ブレンドモードとマテリアルドメイン、UVと極座標、時間によるアニメーション、SDFの図形とスムーズな合成、イージング付きの画面ワイプ、デカールとスキャナー演出、ナイトビジョンやVHS・CRTなどのポストプロセス。
 *   **関連作品:** [ProceduralDrawingMaterialSamples](https://github.com/EmbarrassingMoment/ProceduralDrawingMaterialSamples) や [TransitionFX](https://github.com/EmbarrassingMoment/TransitionFX_Dev) で使っている技法も扱っています。
 *   **講座ページ:** [Colosoで見る](https://coloso.jp/products/technicalartist-kurorekishi-jp)
+
+### 未発表のブラウザ向けソーシャルゲーム
+**Unity 6 / WebGL · クライアントエンジニア（1名体制） · 2026年8月〜**
+*未発表のため、タイトルとゲームの素材は掲載していません。*
+
+ゲームのクライアント全体を担当しています（実行時のC#が約2.6万行、エディタ拡張のツールが約2.1万行）。ディレクター、サーバーエンジニア、シナリオライターと連携して開発しています。
+*   **シナリオ確認ツール:** Windows版の確認用モードで、シナリオのCSVを入れたフォルダを読み込み、本番と同じ画面で再生できます。再読み込みに対応し、セリフの文字あふれ（TextMeshProの実際の折り返しで判定）、存在しない発言者名やジャンプ先、UTF-8以外で保存されたファイルを検出します。ライターはUnityを開かずにシナリオを確認できます。
+*   **エディタの自動化:** 画面やポップアップをコードで組み立てるビルダー、3200pxの立ち絵から顔アイコンを自動で切り抜く仕組み、BGM・SEの音量をEBU R128基準でそろえる処理（MP3のゲイン値だけを書き換えるので、再エンコードによる劣化がありません）。
+*   **WebGLの配信:** PC向け（DXT）とスマホ向け（ASTC）の2本のビルドを出し、入口のページがブラウザの対応形式を見て振り分けます。AddressablesのCDN配信は、CORS・キャッシュ・配信失敗を再現するローカルのCDNで検証し、ビルドのデータは26MBから13MBに削減しました。
+*   **サーバー連携:** Connectプロトコル（Protobuf）のクライアントと、本番と同じエラーコード・冪等性のルールで応答する内蔵のオフラインサーバーを実装し、サーバーが無くても開発・確認できるようにしました。
+*   **安定性:** すべてのエラーを1つの一覧と表示で扱う仕組み、画面遷移が固まる不具合への対策、ゲームが止まったときにページ側で出すエラー表示、ブラウザのタブが裏にあってもゲームを進め続ける仕組み。
+*   **テクニカルアート:** テクスチャを使わず、シェーダーだけで描くタップエフェクト。
 
 ## エンジンへの貢献 (Engine Contributions)
 

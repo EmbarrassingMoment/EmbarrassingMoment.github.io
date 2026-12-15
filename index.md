@@ -22,6 +22,7 @@ With a strong focus on **asset management, workflow optimization**, and **tool d
 **Game Engines**
 ![Unreal Engine 5](https://img.shields.io/badge/Unreal_Engine_5-313131?style=for-the-badge&logo=unrealengine&logoColor=white)
 ![Cocos Creator](https://img.shields.io/badge/Cocos_Creator-2C3E50?style=for-the-badge&logoColor=white)
+![Unity](https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white)
 
 **Languages**
 ![C++](https://img.shields.io/badge/C++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
@@ -57,6 +58,18 @@ A video course on building texture-free materials in Unreal Engine 5.
 *   **Topics:** Blend modes and material domains, UV and polar coordinates, time-based animation, SDF shapes and smooth blending, screen wipes with easing, decals and a scanner-sweep effect, and post-process effects such as night vision and VHS/CRT.
 *   **Related Work:** Covers techniques also used in [ProceduralDrawingMaterialSamples](https://github.com/EmbarrassingMoment/ProceduralDrawingMaterialSamples) and [TransitionFX](https://github.com/EmbarrassingMoment/TransitionFX_Dev).
 *   **Course Page:** [View on Coloso (Japanese)](https://coloso.jp/products/technicalartist-kurorekishi-jp)
+
+### Unannounced Browser Social Game
+**Unity 6 / WebGL · Sole Client Engineer · Aug 2026 – present**
+*The title is withheld until the game is announced. No game assets are shown.*
+
+I built the whole game client (about 26k lines of runtime C# and 21k lines of editor tooling), working with the director, a server engineer and scenario writers.
+*   **Scenario Preview Tool:** A preview mode in the Windows build loads a folder of scenario CSV files and plays them on the real in-game screen. It reloads on demand and catches text overflow (checked against the actual TextMeshPro line breaks), unknown speakers, missing jump labels and files not saved as UTF-8. Writers check their scenes without opening Unity.
+*   **Editor Automation:** Prefab builders that assemble screens and popups from code, face icons cropped automatically from 3200px character art, and BGM/SE loudness matched to EBU R128 targets by editing only the MP3 gain values, with no re-encoding.
+*   **WebGL Delivery:** Two builds, DXT for PC and ASTC for mobile browsers, behind an entry page that picks one based on the browser's texture support. I tested the Addressables CDN setup against a local CDN that simulates CORS, caching and failed downloads, and cut the build's data from 26 MB to 13 MB.
+*   **Server Integration:** A Protobuf client over the Connect protocol, plus a built-in offline server with the real API's error codes and idempotency rules, so the client can be developed and tested without a backend.
+*   **Reliability:** One error catalog and overlay for every failure, guards against screen transitions that would otherwise freeze, a fallback error page for crashes outside the game loop, and gameplay that keeps running while the browser tab is hidden.
+*   **Technical Art:** A texture-free tap effect drawn entirely in shaders.
 
 ## Engine Contributions
 
