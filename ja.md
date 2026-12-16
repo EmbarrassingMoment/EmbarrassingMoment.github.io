@@ -52,7 +52,7 @@ toc_icon: "list-ul"
 
 ## 受託案件 (Contract Work)
 
-### [Coloso オンライン講座](https://coloso.jp/products/technicalartist-kurorekishi-jp)
+### [UE5マテリアル実践：再利用設計からプラグイン化まで](https://coloso.jp/products/technicalartist-kurorekishi-jp)
 **動画講座 / UE5 プロシージャルマテリアル · Coloso (Day1 Company)**
 
 Unreal Engine 5で、テクスチャを使わないマテリアルを作る動画講座です。

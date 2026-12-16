@@ -51,7 +51,7 @@ With a strong focus on **asset management, workflow optimization**, and **tool d
 
 ## Contract Work
 
-### [Online Course on Coloso](https://coloso.jp/products/technicalartist-kurorekishi-jp)
+### [UE5マテリアル実践：再利用設計からプラグイン化まで](https://coloso.jp/products/technicalartist-kurorekishi-jp)
 **Video Course / UE5 Procedural Materials · Coloso (Day1 Company)**
 
 A video course on building texture-free materials in Unreal Engine 5.
